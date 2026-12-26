@@ -1,0 +1,6 @@
+{
+  "name": "CampusFlow",
+  "description": "University campus management platform for Varendra University covering events, lost & found, issue reporting, lab equipment, emergency assistance, notices, and Campus AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
